@@ -1,0 +1,3 @@
+Gazdag vidék Hollandia, melynek csillaga egyre fényesebben ragyog, hála a távoli partokra eljutó kereskedőknek és az ügyes mesterembereknek. Azt mondják, a hollandus tőzsde úgy őrli a pénzt, mintha csak szélmalom volna. Nem csoda hát, hogy a hispánok vaskézzel uralkodnak a vidéken, melynek lakói egyre inkább a rabiga lerázásán mesterkednek.
+- **+2-t kapnak a Hajózás és Értékbecslés képzettségükre, és egy választott mesterségre**.
+- A játékot **1d3+1 hagymával kezdik**. Hogy ez a furcsa vaczak mire jó, csak a Jó Isten tudója.
