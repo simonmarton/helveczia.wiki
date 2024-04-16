@@ -1,0 +1,3 @@
+A magyarok daliás népe vitézségre és harczra termett, s erejét tatár, török ellen mind-mind megpróbálta. Nincs is nagyobb ellensége, mint önnönmaga: Ferencz császár és vitéz II. Győző fejedelem hadai között nagyobb a háborúság és a a tépő belviszály, mint amennyit III. Mehemet ellen hadakoznának.
+- **+2-t kapnak közelharczi támadóértékükre és VO-jukra**.
+- Az őket tépő balsors hatásaként **minden kaland során -2-t kapnak egy mentődobásukra** (véletlenszerűen határozzuk meg az első dobásnál). Ezen túl mindenféle balszerencse, viszály és sorscsapás éri őket, a mesélő kénye–kedve szerint.
