@@ -1,0 +1,3 @@
+Krakóviától Livóniáig terjed a lengyelek büszke birodalma, kik vitézségben és borivásban is a magyarok méltó bajtársai. Szűz Mária kegyelme dicsőséget és szerencsét hozott II. Báthory Mihály királynak, de vagyont nem: országa s nemessége olymód elszegényedett, hogy legjobbjai külhonba kényszerültek szerencsét próbálni.
+- **+2-t kapnak közelharczi támadóértékükre és VO-jukra**
+- Megszerzett **pénzük felét** póstával birtokuk költségeire vagy a Czesztochowai Máriának **kell felajánlaniuk**. Ha vagyont szereznek, egykönnyen el is veszítik azt.
