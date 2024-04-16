@@ -1,0 +1,2 @@
+Amilyen hűvös az ánglius vére, olyan tüzes a vándorló czigányoké. Habár Helvécziából régen fegyverrel és csóvával verték ki őket, színes karavánjaik ezekben a jobb időkben ismét felbukkantak. Kiváló kereskedők, tánczosok és szélhámosok, mikor mi kell: néhányan pedig a vajákosság rejtelmeiben is járatosak.
+- **+2-t kapnak Fürgeség mentődobásukra**.
