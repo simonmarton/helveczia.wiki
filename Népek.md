@@ -11,16 +11,31 @@ Népek **Helvécziában**:
   - 1d6 tallérral kezdenek, +2 szerencsejátékban
   - „Az umbriai szabály”
 - [Angolok](Angolok)
-  - +2-t Kísértés mentődobásra
+  - +2-t Kísértés mentődobásra*
 - [Csehek](Csehek)
   - Harczosok és vagabundok +2-t kapnak tűzfegyverekkel és számszeríjakkal sebzésre
   - Deákok és papok egy extra Tudomány képzettséget tanulhatnak, negyedik szinten elnyerhetik a doktori fokozatot
 - [Czigányok](Czigányok)
   - +2 Fürgeség mentődobásra
 - [Hispánok](Hispánok)
+  - +2 a Bátorság és Kísértés mentődobásra
+  - Pénzük negyedét elegáns öltözékekre és drágaságokra kell költeniük
 - [Hollandusok](Hollandusok)
+  - +2 Hajózás és Értékbecslés képzettségükre, és egy mesterségre
+  - 1d3+1 hagymával kezdik
 - [Kozákok](Kozákok)
+  - Palaczk erős italt felhajtva +2 Bátorságra
+  - Kétszer dobnak „A restség ára” táblázaton
 - [Lengyelek](Lengyelek)
+  - +2 közelharczra és VO-ra
+  - Pénzük felét fel kell ajánlaniuk
 - [Magyarok](Magyarok)
+  - +2 közelharczra és VO-ra
+  - Iduláskor -2-t kapnak egy véletlen mentődobásukra
 - [Svédek](Svédek)
+  - +1 Bátorság és szintenkén +1 Hp
+  - Rossz hírnévn
 - [Zsidók](Zsidók)
+  - Dávid szerencséje
+  - Lót balsorsa
+  - Virtus
