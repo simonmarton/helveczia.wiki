@@ -1,0 +1,3 @@
+Kevés vérszomjasabb martalócz és katona ismert, mint a svékus zsoldos; a hírek szerint kese haja és sápadt orczája mindnek különös vadságot kölcsönöz. Amint az altatódal mondja, “Die Schweden sind gekommen / Haben alles mitgenommen / Haben’s Fenster eingeschlagen / Haben’s Blei davon getragen / Haben Kugeln daraus gegossen / Und die Bauern erschossen.” Habár ez a kép korántsem akkurátus, annyi bizonyos, hogy kitartásban a svédnek párja nem akad kerek e világon.
+- **+1 Bátorságot és szintenkén +1 Hp-t kapnak**.
+- **Rossz hírnévnek** örvendenek hazájuk határainkívül.
