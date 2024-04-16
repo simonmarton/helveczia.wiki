@@ -1,0 +1,3 @@
+Szorgalmuk és szaporaságuk emelte a németeket a kereszténység legerősebb törzsévé, bár ezt a törzset a Sors akarata egyhamar száz kisebb államra és városra hasította. Ezeket számbavenni hiábavalóság lenne, és akad közöttük békés vidék éppúgy, mint kaszárnyáktól és kék mundéros katonaságtól roskado- zó birodalom. Minden német kitanulja azonban ősei valamelyik mesterségét, és azt hozzáértőn gyakorolja.
+- Szorgalmuknak köszönhetően **egy extra Mesterség képzettséget tanulhatnak, és abban +2 bónuszt élveznek**.
+- A czéhek regulái szerint a **játék kezdetétől mesterlegények, és már 4. szinten elnyerhetik a mester rangját**.
