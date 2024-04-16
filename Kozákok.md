@@ -1,0 +1,3 @@
+Távoli síkságok lakói, kik egyaránt harczolnak törökkel–tatárral, s néha Helvécziáig is elkalandoznak. Itt aztán alaposan elámultatnak mindenkit iszákosságukkal és mulatozásukkal; de az is igaz, ikonokra festett szentjeiket is ilyen hévvel tisztelik.
+- Egy **palaczk erős italt felhajtva a jelenet végéig +2-t kapnak Bátorságukra**; és +3-at, ha az ital sampányi bor vagy vodka; de több palaczknál már -2 jár támadásaikra és Ügyesség-alapú dobásaikra.
+- Kalandok között **megpihenve** mindig **kétszer dobnak [„A restség ára”](Pihenés) táblázaton** (XVI. fejezet), s mindég a magasabb vakmerőséget mutató eredményt kell választaniuk.
