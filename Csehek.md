@@ -1,0 +1,3 @@
+Bohémia, Morvaország és Szilézia örökös tartományok lakói városi mesteremberek és tanult filiszterek: míg Prága egyeteme az okkult tudományokról és a mediczináról, Alamóc templomairól, Brünn pedig kiváló lövésziskolájáról ismeretes. Bár természetük nyugodtnak hírlik, tudnivaló, hogy a huszita eretnekek ritka dühödt ellenségei voltak az Anyaszentegyháznak, és maradékaik még ma is ott lappanganak a nép fiai között.
+- A cseh **harczosok és vagabundok +2-t kapnak tűzfegyverekkel és számszeríjakkal okozott sebzésükre**.
+- A cseh **deákok és papok egy extra Tudomány képzettséget tanulhatnak**, és már **negyedik szinten elnyerhetik a doktori fokozatot**.
