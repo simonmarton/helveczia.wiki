@@ -1,0 +1,3 @@
+A spanyol népnek az Új Világban van manapság a legtöbb dolga, de mivel pogány és az Anyaszentegyházat tagadó eretnek a Spanyol Németalföldön, az esőverte Katalóniában és máshol is sok van, hát utánuk mennek, ki a Hispán Inkvizícziót, ki pedig saját bátorságát követve.
+- **+2-t kapnak a Bátorság és Kísértés mentődobásaikra**.
+- **Pénzük negyedét** minden körülmények között **elegáns öltözékekre** és a hispán módihoz illő **drágaságokra kell költeniük**.
