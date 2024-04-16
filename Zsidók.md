@@ -1,0 +1,4 @@
+A Mózes-hit és az Ótestámentom követői nem nagy számúak, de könnyen felismerhetők fekete gúnyájukról, amelyet vándorló útjaikon hordanak. Főként vagabundok és deákok, néha rabbik, s csak ritkán adják magukat a harczosok életére. Mint a Mindenható választott népe, a gondviselés szeme előtt vannak, annak minden előnyével és hátulütőjével.
+- **Dávid szerencséje**: magas Virtus mellett kalandonként két alkalommal két koczkával dobhatják egy megmenekülésükhöz fontos próbadobásukat, és a jobb értéket vehetik figyelembe.
+- **Lót balsorsa**: alacsony Virtus mellett kalandonként egy alkalommal a mesélő két koczkával dobathatja egy próbadobásukat, és a rosszabb értéket kell elszenvedniük.
+- **Virtus**: a zsidók népük saját törvényei szerint élnek, amelyek a Tízparancsolatból és a Talmud rendelkezéseiből táplálkoznak.
