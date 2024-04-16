@@ -1,0 +1,2 @@
+Hideg véréről és halszerű temperamentumáról ismeretes mind, ki a ködös szigetország lakója. Helvéczia földjén nemigen fordulnak meg, de ha jövetelük czélja kerül szóba, egy különcz ánglius lord, messzire szakadt kirurgus vagy elcsapott inas ezt egy odavetett _„Well”_ segítségével nyugtázza.
+- **+2-t kapnak Kísértés mentődobásukra**.
