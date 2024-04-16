@@ -1,0 +1,4 @@
+Ahány városka, annyi kicsiny birodalom áll a taljánok rendetlen földjén. Néhány, mint a Pápai Állam, Florenczia és Venéczia nagyobb erejű és befolyású, és minduntalan van valaki, aki szomszédjait meghódítva újra a régi rómaiak nyomdokába lépne, ami könnyen jön, könnyen is megy: az olaszok sokat nyernek és sokat vesztenek, mert tudják, hogy mind Isten áldását, mind Fortuna javait bőségesen mérték boldog nemzetségüknek.
+- Mint Ő szentségéhez, a Római Pápához közel álló nép, **minden gyónás esetében +1-et kapnak a visszakapott Virtushoz**.
+- Fortuna kegyeltjeiként **+1d6 tallérral kezdenek**, és később is jó sors kíséri őket **a szerencsejátékokban (+2 a képzettségre)**.
+- **„Az umbriai szabály”**: Ha a mesélő másként nem határoz, két olasz mindig 1:6 eséllyel halálos ellenségnek számít a szülővárosaik közötti háborúság, valamilyen régi vendetta, vagy pártoskodás miatt.
