@@ -1,0 +1,2 @@
+Habár Burgundia, Occitánia és Auvergne daczol még roppant hatalmával, a franczia királynál csak a török császár a nagyobb uralkodó. A gazdag és hatalmas föld lakói roppantmód nagyra tartják az elegancziát, és bár más-más módon, pórok és neme- sek egyaránt jeleskednek gyakorlásában.
+- +1-et kapnak VO-jukra és Fürgeség mentődobásaikra.
