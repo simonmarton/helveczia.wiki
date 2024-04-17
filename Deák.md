@@ -1,0 +1,17 @@
+Az egyetemeken bevett hét szabad művészet, s nem kevés okkult tudomány művelői, kiket hol garaboncziásoknak és ördöngösöknek tartanak, hol grófok, püspökök és bürgermeisterek versengnek kegyeikért. Helvéczia szabadsága okán a deákság nagyon elterjedett: erdei tanyákon, magas völgyek erősségeiben és városokban is hódolnak mesterségüknek. Jóllehet a deákok harczi kedve nem utolsó pár kupa bor után, s egyik-másik úgy forgatja a vasat, mint a nyelvét, nem érhetnek fel a harczosokkal, és nem viselhetnek nehéz vértezeteket.
+- **Támadásbónusz:** Szint*2/3
+- **Mentődobás:** Kísértés az első, Bátorság és Fürgeség a második oszlop szerint
+- **Fegyverhasználat:** bármilyen
+- **Páncélhasználat:** csak könnyű
+- **Hp:** szintenként 1d6
+
+Minthogy a deákok varázsigéi ab ovo ellentétben állnak az Anyaszentegyház akaratával, varázstudományukra a következő korlátozások érvényesek:
+- A magas Virtusú deákok nem tanulhatnak be új varázslatokat, amíg megfelelő, jól kiválasztott bűnökkel legalább semleges Virtust nem érnek el.
+- Kiemelkedően szent helyen – tehát pl. egy szent sírja előtt vagy egy különösen jámbor remete odújában – a deák varázslatok csak sikeres Kísértés dobással lépnek működésbe.
+
+A deákok képességei a következők:
+- **Tudomány:** minden deák **két extra, véletlenszerű tudományos képzettséggel kezdi a játékot**.
+- **Varázslatok:** sötét fóliánsokban és titkos iratokban lappangnak a deák varázsigék, s használóiknak bonyolult metódusokkal, latin formulákkal és goéczikus összefüggések tanulmányozásával kell őket elméjükben rögzíteniük. **A varázsigékhez** továbbá kijelölt **alkémikus mixtúrák és anyagi komponensek szükségeltetnek**, melyeket kikeverni külön munka és gond. **Az elmondott varázslatok elvesznek, és azokat újra meg kell tanulni**; hasonlóan, a komponensek is kimerülnek, és azokat újra kell keverni.
+- **Bónusz varázslatok:** ha a deák **átlag fölötti Intelligencziával** rendelkezik, **bónusz varázslatokat kap**, melyeket **heti rendszerességgel** újra és **újra felhasználhat**: 12-14 közötti tulajdonságnál egy első, 15-17-nél egy első és egy második, 18-nál egy első, egy második és egy harmadik szintűt. Ezeket az igéket a karakter szintjétől függetlenül alkalmazhatja, és (ha azok aránylag közönséges tárgyak) nem szükséges hozzájuk anyagi komponenseket felhasználnia, csak sikeres Kísértést kell dobnia. Visszaidézésükhöz a hét végén megintcsak Kísértést kell dobni. Ha ez a próba sikertelen, a varázslat nem vész el, de egy hétig nem alkalmazható.
+- **Varázskönyv:** egy deák varázskönyvei kezdetben **mindig annyi varázslatot tartalmaznak**, amennyit **egyszerre rendesen (bónuszok nélkül) el tud mondani, valamint még 1d3+2 szintnyit**. Mindezeket véletlen szerint (koczkával kidobva) kell meghatározni, de a szintek elosztása a játékos kedvén múlik. Az újabb varázslatokat más forrásokból kell megszerezni, úgymint ritka okkult iratokból, poros sírok mélyiről, netán magától a Sátántól (aki nem adja őket könnyen).
+- **Doktorátus:** a hatodik szintet elért deákok tudományos eredményeik bemutatásával és tetemes költségek árán **doktorátust szerezhetnek bármelyik egyetemen**. Ez igen nagy tekintélyt jelent, de speczifikus előnyökkel is jár. A karakter **6 extra pontot oszthat el tudományos képzettségei között** (egyre maximálisan 3 pont tehető), **vagy új tudományt tanulhat ki. 1d3+3 szintnyi új varázslatot sajátíthat el**, és ettől kezdve **saját maga is alkothat új varázslatokat**, amelyek a nevét fogják viselni, míg világ a világ.
