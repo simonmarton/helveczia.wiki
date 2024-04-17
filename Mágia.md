@@ -35,3 +35,5 @@ a varázshasználó megszüntetheti saját varázsigéi hatását, de ehhez sike
 
 #### Varázstárgyak
 A varázslatos tárgyak egy része a régi korokból maradt fenn, mások a körülmények vagy a megalkotásukra fordított műgond hatására nyerik el mágikus erejüket. Beazonosításukra az Alkímia (tincturák, flastromok, porok) vagy Okkultizmus (egyéb tárgyak) képzettség alkalmas, s ez általában Nehéz próbát jelent. Ha a próbálkozás sikertelen, akkor a varázseszköz erőit a gyakorlatban kell kitapasztalni.
+
+![Screenshot 2024-04-17 at 17 54 11](https://github.com/simonmarton/helveczia/assets/15610939/b1302afd-8d12-4939-97b7-48befb4dd5dc)
