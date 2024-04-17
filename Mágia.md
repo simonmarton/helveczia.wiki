@@ -9,3 +9,4 @@ Akár papok, akár deákok varázslatairól van szó, az egy rögzített formula
 A fő különbség a varázslatok megszerzésének és preparácziójának módjában van. A papok szent helyeken fogadják elméjükbe a keresztény tanok igéit, a deákok azonban könyvekben és iratokban tanulmányozzák praktikáikat, mikből egyet-kettőt mindig maguknál hordanak. Nekik a varázserőhöz anyagi komponenseket is használniuk kell.
 
 ### [A papok imái](Imák)
+### [A deák varázslatok](Varázslatok)
