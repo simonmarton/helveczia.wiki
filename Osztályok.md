@@ -13,7 +13,7 @@
 - Fegyverhasználat: bármilyen
 - Pánczélhasználat: könnyű
 - Hp: szintenként 1d8
-- 1. és 5. szinten specializáczió: Jobb kezdeményezés, Mondák, Orvtámadás, Vagabundus képzettségek, Úti szerencse
+- 1\. és 5. szinten specializáczió: Jobb kezdeményezés, Mondák, Orvtámadás, Vagabundus képzettségek, Úti szerencse
 
 #### [Pap](Pap)
 - Támadásbónusz: Szint*2/3
