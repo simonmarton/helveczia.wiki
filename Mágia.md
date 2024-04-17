@@ -6,6 +6,6 @@ Hogyisne kísérné, hiszen a magas Virtus és a deák mágia nem tűrheti egym�
 
 Akár papok, akár deákok varázslatairól van szó, az egy rögzített formula képét veszi fel. Ezt más-más módon, de meg kell szerezni és használatra preparálni; mikor pedig elmondatik, egyben felhasználtatik s az egész proczedurát előlről kell kezdeni. Csak a különösen élénk eszű papok és deákok képesek egy-két varázsigét más módon felidézni, s ezt sem tehetik meg túl nagy gyakorisággal, hacsak abban őket valamilyen ritka varázslatos eszköz meg nem segíti.
 
-A fő különbség a varázslatok megszerzésének és preparácziójának módjában van. A papok szent he- lyeken fogadják elméjükbe a keresztény tanok igéit, a deákok azonban könyvekben és iratokban tanulmá- nyozzák praktikáikat, mikből egyet-kettőt mindig maguknál hordanak. Nekik a varázserőhöz anyagi komponenseket is használniuk kell.
+A fő különbség a varázslatok megszerzésének és preparácziójának módjában van. A papok szent helyeken fogadják elméjükbe a keresztény tanok igéit, a deákok azonban könyvekben és iratokban tanulmányozzák praktikáikat, mikből egyet-kettőt mindig maguknál hordanak. Nekik a varázserőhöz anyagi komponenseket is használniuk kell.
 
-[A papok imái](Imák)
+## [A papok imái](Imák)
