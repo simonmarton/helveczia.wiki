@@ -24,6 +24,8 @@
 - Betartandó szabályok: Czölibátus, Engedelmesség, Pax Dei
 - Képességek: Varázslatok, Bónusz varázslatok, Gyógyítás, Ördögűzés, Doktorátus
 
+#### [Deák](Deák)
+
 ## Fejlődési táblázat
 ![Fejlődési táblázat](https://github.com/simonmarton/helveczia/assets/15610939/3014245f-187a-4511-8eaa-eef712d37494)
 **Tapasztalat**: minden következő szint eléréséhez **[Jelenlegi szint*2000]** további TP szükséges.  
