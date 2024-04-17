@@ -16,6 +16,13 @@
 - 1. és 5. szinten specializáczió: Jobb kezdeményezés, Mondák, Orvtámadás, Vagabundus képzettségek, Úti szerencse
 
 #### [Pap](Pap)
+- Támadásbónusz: Szint*2/3
+- Mentődobás: Bátorság és Kísértés az első, Fürgeség a második oszlop szerint
+- Fegyverhasználat: boto és husáng, csak önvédelemből
+- Pánczélhasználat: papi öltözék
+- Hp: szintenként 1d8
+- Betartandó szabályok: Czölibátus, Engedelmesség, Pax Dei
+- Képességek: Varázslatok, Bónusz varázslatok, Gyógyítás, Ördögűzés, Doktorátus
 
 ## Fejlődési táblázat
 ![Fejlődési táblázat](https://github.com/simonmarton/helveczia/assets/15610939/3014245f-187a-4511-8eaa-eef712d37494)
