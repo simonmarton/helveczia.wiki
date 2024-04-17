@@ -25,7 +25,12 @@
 - Képességek: Varázslatok, Bónusz varázslatok, Gyógyítás, Ördögűzés, Doktorátus
 
 #### [Deák](Deák)
-
+- Támadásbónusz: Szint*2/3
+- Mentődobás: Kísértés az első, Bátorság és Fürgeség a második oszlop szerint
+- Fegyverhasználat: bármilyen
+- Pánczélhasználat: csak könnyű
+- Hp: szintenként 1d6
+- Képességek: Tudomány, Varázslatok, Bónusz varázslatok, Varázskönyv, Doktorátus
 
 ## Fejlődési táblázat
 ![Fejlődési táblázat](https://github.com/simonmarton/helveczia/assets/15610939/3014245f-187a-4511-8eaa-eef712d37494)
