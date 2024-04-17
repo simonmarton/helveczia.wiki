@@ -9,4 +9,29 @@ Akár papok, akár deákok varázslatairól van szó, az egy rögzített formula
 A fő különbség a varázslatok megszerzésének és preparácziójának módjában van. A papok szent helyeken fogadják elméjükbe a keresztény tanok igéit, a deákok azonban könyvekben és iratokban tanulmányozzák praktikáikat, mikből egyet-kettőt mindig maguknál hordanak. Nekik a varázserőhöz anyagi komponenseket is használniuk kell.
 
 ### [A papok imái](Imák)
+
 ### [A deák varázslatok](Varázslatok)
+
+### A mágia szabályai
+
+#### Mágiahasználat
+A varázsláshoz viszonylagos mozgási szabadság szükséges, kivéve ha a varázsige csak szavakat igényel. Amennyiben a karaktert megzavarnák a varázslat elmondásában (például cselekvése előtt meg-
+sebzik a körben), vagy nehéz körülmények között (viharban, vágtató lóról s. a. t. ) kell varázsolnia, sikeres Kísértés dobásra van szükség, hogy a varázslat létrejöjjön. Ha a próba sikertelen, a varázslat elvész.
+
+#### Varázslatok hatótávolsága
+A legtöbb távolba ható varázslat a következő kategóriákba sorolható:
+- érintés: közvetlen közelben, karnyújtásra
+- rövid: pár lépésnyire, egyazon helységben
+- közepes: távolabb, egy udvar vagy nagyterem túlsó sarkában
+- hosszú: messze, de még látóés hallótávolságban
+
+Ezek relatív mértékek, és soha senki nem fogja pontosan lemérni őket. A varázslatok között néha ennél pontosabb távolságok szerepelnek.
+
+#### Védekezés varázslatok ellen
+Az ártalmas varázslatok többsége ellen valamilyen mentődobás dobható. A dobás nehézsége legtöbbször Közepes, a sikeres mentődobás felezi vagy teljesen megszünteti a hatást. Mindenki dönthet úgy, hogy nem kíván védekezni a varázslat ellen, és ebben az esetben az maradéktalanul érvényesül. Ilyenkor természetesen mentődobás sem dobható. Ellentétes az az eset, ha valaki veszélytelen varázslat ellen akar védekezni – ezt általában megteheti és értelemszerűen adódó mentődobást dobhat.
+
+#### Varázslatok megszüntetése
+a varázshasználó megszüntetheti saját varázsigéi hatását, de ehhez sikeres Kísértést kell dobnia. Ez csak magukra a varázslatokra vonatkozik: kifejtett hatásuk ezután is fennmarad!
+
+#### Varázstárgyak
+A varázslatos tárgyak egy része a régi korokból maradt fenn, mások a körülmények vagy a megalkotásukra fordított műgond hatására nyerik el mágikus erejüket. Beazonosításukra az Alkímia (tincturák, flastromok, porok) vagy Okkultizmus (egyéb tárgyak) képzettség alkalmas, s ez általában Nehéz próbát jelent. Ha a próbálkozás sikertelen, akkor a varázseszköz erőit a gyakorlatban kell kitapasztalni.
