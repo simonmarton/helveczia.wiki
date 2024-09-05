@@ -22,3 +22,4 @@
 - [Mágia és hit](Mágia)
   - [A papok imái](Imák)
   - [A deák varázslatok](Varázslatok)
+- [Felszerelés](Felszerelés)
